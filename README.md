@@ -9,7 +9,7 @@ This repository hosts the finalized research paper analyzing four canonical *TP5
 - **Thermodynamic Stability ($\Delta \Delta G$):** Literature-compiled folding free energy changes ($\text{kcal/mol}$) separating mild-to-moderate interface penalties from severe core-destabilizing penalties and cavity-forming mutants (such as Y220C) with therapeutic implications for small-molecule stabilizers.
 
 ## Repository Contents
-- **`Research_1.docx`** *(or your exported filename)*: The finalized research paper formatted in APA 7 style.
+- **`Research_1.docx`**: The finalized research paper formatted in APA 7 style.
 - **`README.md`**: Repository overview, summary of methods/findings, and formatting notes.
 
 ## Formatting Standards
